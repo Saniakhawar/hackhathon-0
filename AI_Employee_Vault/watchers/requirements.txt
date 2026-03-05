@@ -1,0 +1,30 @@
+# AI Employee Watcher Dependencies
+# Silver Tier - All Watchers (Gmail, LinkedIn, Filesystem)
+
+# Core dependencies
+watchdog>=4.0.0       # File system monitoring
+
+# Gmail Watcher (Silver tier)
+google-api-python-client>=2.0.0
+google-auth-httplib2>=0.0.3
+google-auth-oauthlib>=0.0.4
+
+# LinkedIn Watcher (Silver tier)
+playwright>=1.40.0
+
+# MCP Servers (Model Context Protocol)
+mcp>=1.0.0
+
+# Email MCP Server
+email-validator>=2.0.0  # Email validation
+
+# Common utilities
+python-dotenv>=1.0.0  # Environment variable management
+requests>=2.28.0      # HTTP requests for API calls
+
+# Optional: LinkedIn API (unofficial - use with caution)
+# linkedin-api>=2.0.0
+
+# Development
+# pytest>=7.0.0       # Testing
+# black>=23.0.0       # Code formatting

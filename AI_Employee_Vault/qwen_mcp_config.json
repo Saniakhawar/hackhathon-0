@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-server-filesystem", "--allowed-dirs", "C:\\Users\\hp\\Desktop\\FTE_AI_Employee\\AI_Employee_Vault"]
+    },
+    "email": {
+      "command": "python",
+      "args": ["C:\\Users\\hp\\Desktop\\FTE_AI_Employee\\AI_Employee_Vault\\mcp_servers\\email_mcp.py"],
+      "env": {
+        "VAULT_PATH": "C:\\Users\\hp\\Desktop\\FTE_AI_Employee\\AI_Employee_Vault",
+        "GMAIL_CREDENTIALS_PATH": "C:\\Users\\hp\\Desktop\\FTE_AI_Employee\\credentials.json"
+      }
+    },
+    "linkedin": {
+      "command": "python",
+      "args": ["C:\\Users\\hp\\Desktop\\FTE_AI_Employee\\AI_Employee_Vault\\mcp_servers\\linkedin_mcp.py"],
+      "env": {
+        "VAULT_PATH": "C:\\Users\\hp\\Desktop\\FTE_AI_Employee\\AI_Employee_Vault"
+      }
+    }
+  }
+}
